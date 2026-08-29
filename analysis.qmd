@@ -27,3 +27,9 @@ storms |>
     caption = "Source: NOAA / dplyr::storms"
   )
 ```
+
+```{r}
+storms_recent <- storms |> 
+  filter(year >= 2000) |> 
+  select(year, name, status, wind, pressure)
+```
