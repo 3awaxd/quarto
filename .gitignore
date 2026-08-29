@@ -1,0 +1,18 @@
+# History and workspace data
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio project configuration
+.Rproj.user/
+
+# Quarto internal files and chunk caches
+/.quarto/
+*_cache/
+
+# Environment files (API keys, secrets)
+.Renviron
+
+# Operating system files
+.DS_Store
+Thumbs.db
